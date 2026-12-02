@@ -5,8 +5,6 @@
 
 **Powered by Lynx Hack**
 
-![Lynx Launcher](preview/home.png)
-
 ## แนวคิด UI
 
 - ธีมขาว-ดำ minimal editorial วางคอลัมน์กลางแบบเว็บพอร์ตโฟลิโอ
